@@ -1,4 +1,4 @@
-module github.com/xmidt-org/device-scheduler
+module github.com/rdkcentral/device-scheduler
 
 go 1.21
 
